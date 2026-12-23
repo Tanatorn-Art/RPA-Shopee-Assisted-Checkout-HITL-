@@ -1,0 +1,45 @@
+{
+  "browser": {
+    "userDataDir": "./chrome-profile",
+    "headless": false,
+    "channel": "chrome",
+    "viewport": {
+      "width": 1280,
+      "height": 800
+    }
+  },
+  "product": {
+    "url": "https://shopee.co.th/example-product-i.123456.789012",
+    "variants": ["สีดำ", "256GB"],
+    "quantity": 1
+  },
+  "schedule": {
+    "enabled": false,
+    "targetTime": "2026-12-25T12:00:00.000+07:00",
+    "preRefreshOffsetMs": 300,
+    "ntpServer": "pool.ntp.org"
+  },
+  "checkout": {
+    "maxPriceLimit": 15900,
+    "applyPlatformVoucher": true,
+    "applyShopVoucher": false,
+    "paymentMethod": "QR PromptPay"
+  },
+  "humanInTheLoop": {
+    "enableSoundAlert": true,
+    "enableDesktopNotification": true,
+    "bringWindowToFront": true,
+    "resumeStabilityWaitMs": 600,
+    "hotkeys": {
+      "start": "F8",
+      "manualResume": "F9",
+      "emergencyStop": "Escape"
+    }
+  },
+  "safety": {
+    "dryRun": true,
+    "screenshotOnError": true,
+    "maxRetryPerStep": 3,
+    "actionTimeoutMs": 5000
+  }
+}
